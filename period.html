@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Period - Paleopaedia</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="period-page">
+        <nav class="breadcrumb">
+            <a href="index.html">Home</a>
+            <span>›</span>
+            <span id="breadcrumb-period">Loading...</span>
+        </nav>
+
+        <header class="period-header" id="periodHeader">
+            <div class="period-header-content">
+                <h1 class="period-page-title" id="periodTitle">Loading...</h1>
+                <p class="period-page-years" id="periodYears"></p>
+                <p class="period-page-description" id="periodDescription"></p>
+            </div>
+        </header>
+
+        <main class="creatures-section">
+            <div class="creatures-grid" id="creaturesGrid">
+                <div class="loading">Loading creatures</div>
+            </div>
+            <div class="no-results" id="noResults" style="display: none;">
+                No creatures found for this period yet.
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>
+                <a href="index.html">← Back to Geological Timescale</a>
+            </p>
+            <p style="margin-top: 10px; opacity: 0.7;">
+                Paleopaedia - Exploring 4 billion years of life on Earth
+            </p>
+        </footer>
+    </div>
+
+    <script src="js/periods.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            loadPeriodPage();
+        });
+    </script>
+</body>
+</html>

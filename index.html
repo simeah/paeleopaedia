@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paleopaedia - Prehistoric Creature Encyclopedia</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="main-page">
+        <header class="main-header">
+            <h1 class="main-title">PALEOPAEDIA</h1>
+            <p class="main-subtitle">Encyclopedia of Prehistoric Life</p>
+        </header>
+
+        <div class="search-container">
+            <input type="text" class="search-input" id="searchInput" placeholder="Search creatures..." onkeyup="handleSearch(event)">
+        </div>
+
+        <div class="timescale-container">
+            <h2 class="timescale-title">Geological Timescale</h2>
+
+            <!-- Cenozoic Era -->
+            <div class="era-section">
+                <div class="era-label">Cenozoic Era - Age of Mammals</div>
+                <div class="periods-grid">
+                    <a href="period.html?id=quaternary" class="period-card period-quaternary">
+                        <div class="period-color color-quaternary"></div>
+                        <div class="period-info">
+                            <div class="period-name">Quaternary <span class="creature-count" id="count-quaternary"></span></div>
+                            <div class="period-years">2.6 million years ago - Present</div>
+                        </div>
+                        <span class="period-arrow">→</span>
+                    </a>
+                    <a href="period.html?id=neogene" class="period-card period-neogene">
+                        <div class="period-color color-neogene"></div>
+                        <div class="period-info">
+                            <div class="period-name">Neogene <span class="creature-count" id="count-neogene"></span></div>
+                            <div class="period-years">23 - 2.6 million years ago</div>
+                        </div>
+                        <span class="period-arrow">→</span>
+                    </a>
+                    <a href="period.html?id=paleogene" class="period-card period-paleogene">
+                        <div class="period-color color-paleogene"></div>
+                        <div class="period-info">
+                            <div class="period-name">Paleogene <span class="creature-count" id="count-paleogene"></span></div>
+                            <div class="period-years">66 - 23 million years ago</div>
+                        </div>
+                        <span class="period-arrow">→</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Mesozoic Era -->
+            <div class="era-section">
+                <div class="era-label">Mesozoic Era - Age of Reptiles</div>
+                <div class="periods-grid">
+                    <a href="period.html?id=cretaceous" class="period-card period-cretaceous">
+                        <div class="period-color color-cretaceous"></div>
+                        <div class="period-info">
+                            <div class="period-name">Cretaceous <span class="creature-count" id="count-cretaceous"></span></div>
+                            <div class="period-years">145 - 66 million years ago</div>
+                        </div>
+                        <span class="period-arrow">→</span>
+                    </a>
+                    <a href="period.html?id=jurassic" class="period-card period-jurassic">
+                        <div class="period-color color-jurassic"></div>
+                        <div class="period-info">
+                            <div class="period-name">Jurassic <span class="creature-count" id="count-jurassic"></span></div>
+                            <div class="period-years">201 - 145 million years ago</div>
+                        </div>
+                        <span class="period-arrow">→</span>
+                    </a>
+                    <a href="period.html?id=triassic" class="period-card period-triassic">
+                        <div class="period-color color-triassic"></div>
+                        <div class="period-info">
+                            <div class="period-name">Triassic <span class="creature-count" id="count-triassic"></span></div>
+                            <div class="period-years">252 - 201 million years ago</div>
+                        </div>
+                        <span class="period-arrow">→</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Paleozoic Era -->
+            <div class="era-section">
+                <div class="era-label">Paleozoic Era - Ancient Life</div>
+                <div class="periods-grid">
+                    <a href="period.html?id=permian" class="period-card period-permian">
+                        <div class="period-color color-permian"></div>
+                        <div class="period-info">
+                            <div class="period-name">Permian <span class="creature-count" id="count-permian"></span></div>
+                            <div class="period-years">299 - 252 million years ago</div>
+                        </div>
+                        <span class="period-arrow">→</span>
+                    </a>
+                    <a href="period.html?id=carboniferous" class="period-card period-carboniferous">
+                        <div class="period-color color-carboniferous"></div>
+                        <div class="period-info">
+                            <div class="period-name">Carboniferous <span class="creature-count" id="count-carboniferous"></span></div>
+                            <div class="period-years">359 - 299 million years ago</div>
+                        </div>
+                        <span class="period-arrow">→</span>
+                    </a>
+                    <a href="period.html?id=devonian" class="period-card period-devonian">
+                        <div class="period-color color-devonian"></div>
+                        <div class="period-info">
+                            <div class="period-name">Devonian <span class="creature-count" id="count-devonian"></span></div>
+                            <div class="period-years">419 - 359 million years ago</div>
+                        </div>
+                        <span class="period-arrow">→</span>
+                    </a>
+                    <a href="period.html?id=silurian" class="period-card period-silurian">
+                        <div class="period-color color-silurian"></div>
+                        <div class="period-info">
+                            <div class="period-name">Silurian <span class="creature-count" id="count-silurian"></span></div>
+                            <div class="period-years">443 - 419 million years ago</div>
+                        </div>
+                        <span class="period-arrow">→</span>
+                    </a>
+                    <a href="period.html?id=ordovician" class="period-card period-ordovician">
+                        <div class="period-color color-ordovician"></div>
+                        <div class="period-info">
+                            <div class="period-name">Ordovician <span class="creature-count" id="count-ordovician"></span></div>
+                            <div class="period-years">485 - 443 million years ago</div>
+                        </div>
+                        <span class="period-arrow">→</span>
+                    </a>
+                    <a href="period.html?id=cambrian" class="period-card period-cambrian">
+                        <div class="period-color color-cambrian"></div>
+                        <div class="period-info">
+                            <div class="period-name">Cambrian <span class="creature-count" id="count-cambrian"></span></div>
+                            <div class="period-years">538 - 485 million years ago</div>
+                        </div>
+                        <span class="period-arrow">→</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <footer class="footer" style="background: transparent; margin-top: 40px;">
+            <p style="color: var(--sand); text-shadow: 1px 1px 3px rgba(0,0,0,0.8);">
+                Paleopaedia - Exploring 4 billion years of life on Earth
+            </p>
+        </footer>
+    </div>
+
+    <script src="js/periods.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+    <script>
+        // Initialize creature counts on page load
+        document.addEventListener('DOMContentLoaded', function() {
+            updateCreatureCounts();
+        });
+    </script>
+</body>
+</html>

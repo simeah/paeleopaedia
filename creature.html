@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creature - Paleopaedia</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="creature-page">
+        <nav class="breadcrumb">
+            <a href="index.html">Home</a>
+            <span>›</span>
+            <a href="#" id="breadcrumb-period-link">Period</a>
+            <span>›</span>
+            <span id="breadcrumb-creature">Loading...</span>
+        </nav>
+
+        <div class="creature-content">
+            <article class="creature-main">
+                <h1 class="creature-title" id="creatureTitle">Loading...</h1>
+
+                <p class="creature-intro" id="creatureIntro"></p>
+
+                <section class="creature-section" id="descriptionSection">
+                    <h2>Description</h2>
+                    <div id="creatureDescription"></div>
+                </section>
+            </article>
+
+            <aside class="infobox">
+                <div class="infobox-title" id="infoboxTitle">Loading...</div>
+                <img src="" alt="" class="infobox-image" id="infoboxImage">
+                <p class="infobox-image-caption" id="infoboxCaption"></p>
+
+                <table>
+                    <tr>
+                        <th>Scientific name</th>
+                        <td id="infoScientific"></td>
+                    </tr>
+                    <tr>
+                        <th>Period</th>
+                        <td id="infoPeriod"></td>
+                    </tr>
+                    <tr>
+                        <th>Era</th>
+                        <td id="infoEra"></td>
+                    </tr>
+                    <tr>
+                        <th>Lived</th>
+                        <td id="infoYears"></td>
+                    </tr>
+                    <tr>
+                        <th>Diet</th>
+                        <td id="infoDiet"></td>
+                    </tr>
+                    <tr>
+                        <th>Length</th>
+                        <td id="infoLength"></td>
+                    </tr>
+                    <tr>
+                        <th>Weight</th>
+                        <td id="infoWeight"></td>
+                    </tr>
+                    <tr>
+                        <th>Location</th>
+                        <td id="infoLocation"></td>
+                    </tr>
+                </table>
+
+                <table class="classification-table">
+                    <tr>
+                        <td colspan="2" class="infobox-section-header">Scientific Classification</td>
+                    </tr>
+                    <tbody id="classificationBody">
+                    </tbody>
+                </table>
+            </aside>
+        </div>
+
+        <footer class="footer">
+            <p>
+                <a href="index.html">← Back to Geological Timescale</a>
+            </p>
+            <p style="margin-top: 10px; opacity: 0.7;">
+                Paleopaedia - Exploring 4 billion years of life on Earth
+            </p>
+        </footer>
+    </div>
+
+    <script src="js/periods.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            loadCreaturePage();
+        });
+    </script>
+</body>
+</html>
